@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>the biggest vs the smallest</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=JetBrains+Mono:wght@600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="explorable.css">
+</head>
+<body class="body">
+<div class = "page">
+    <header class="toptext">
+        <span class="butoon-up">Interactive Scale Explorer</span>
+        <h1>Are Humans Closer to the <span class="hl-pink">Biggest</span> or the <span class="hl-blue">Smallest</span> Thing?</h1>
+        <p class="parag">We love comparing ourselves to everything around us out of pure curiosity, or just to see where we really stand.</p>
+        <p class="parag">Drag the slider below to jump from plank length to the edge of the observable universe and see the answer for yourself.</p>
+    </header>
+    <section class="controls" aria-label="Scale explorer">
+        <label for="slider" class="rangerlabel">Scale slider</label>
+        <input type="range" max="11" min="0" id="slider" value="4" class="ranger">
+    </section>
+    <h1 id="title"></h1>
+    <p id="size"></p>  
+    <div class="container" id="drawing"></div>
+    <section class="conclusion">
+            <span class="conclusion-badge">The Verdict</span>
+            <p>Even though the observable universe feels impossibly huge <strong>we as humans are closer to the biggest thing in the universe than to the smallest</strong> about <strong>26 orders of magnitude</strong> up versus roughly <strong>35 orders of magnitude</strong> down to the Planck length.</p>
+    </section>
+    <footer class="end">
+     Made for <a href="https://explorables.hackclub.com/" target="_blank" >explorables.</a> by <strong>Salah Eddine Ben Gourar</strong>.
+    </footer>
+</div>
+<script src="explorable.js"></script>
+
+
+</body>
+</html>
